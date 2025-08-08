@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+<Brand>
+	<name>brand-1</name>
+	<cost>$100</cost>
+	<item-count>33</item-count>
+</Brand>
+</products>
